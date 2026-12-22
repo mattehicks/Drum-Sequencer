@@ -1,0 +1,48 @@
+{
+  "name": "d20-sequencer",
+  "version": "1.0.0",
+  "description": "D20 drum and percussion synth sequencer",
+  "main": "main.js",
+  "author": "Matt",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.thetruett.d20sequencer",
+    "productName": "D20 Sequencer",
+    "files": [
+      "main.js",
+      "V2/index.html"
+    ],
+    "extraResources": [
+      {
+        "from": "V2/instrument-library",
+        "to": "instrument-library"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "portable": {
+      "artifactName": "D20Sequencer-Portable-${version}.exe"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "artifactName": "D20Sequencer-Setup-${version}.exe"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
