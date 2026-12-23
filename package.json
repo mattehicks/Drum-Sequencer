@@ -1,6 +1,6 @@
 {
   "name": "d20-sequencer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "D20 drum and percussion synth sequencer",
   "main": "main.js",
   "author": "Matt",
@@ -25,7 +25,8 @@
       "target": [
         "nsis",
         "portable"
-      ]
+      ],
+      "icon": "assets/icon.png"
     },
     "portable": {
       "artifactName": "D20Sequencer-Portable-${version}.exe"
